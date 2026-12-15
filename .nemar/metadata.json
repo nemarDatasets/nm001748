@@ -1,47 +1,15 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Henry & Obleser (2012) — Dissociable Neural Response Signatures for Slow AM and FM in Human Auditory Cortex",
+  "description": "Raw EEG recordings from 16 participants passively listening to amplitude-modulated (AM) and frequency-modulated (FM) narrow-band noise with 3 Hz modulation. The data were originally collected by Henry & Obleser at MPI Leipzig to study dissociable neural response signatures for slow AM and FM in human auditory cortex. This BIDS version was converted from a re-hosted HuggingFace copy and contains 32 recordings (2 conditions per participant).",
+  "methods_description": "EEG was recorded with a TMSi Refa amplifier at 500 Hz with 64 EEG channels plus a nasal reference and 2 bipolar EOG channels. Participants passively listened to AM and FM narrow-band noise stimuli. The original TMSi int32 recordings were converted to BrainVision float32 µV format, and trigger channel data were saved as events.tsv.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Molly J Henry": {},
     "Jonas Obleser": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.1371/journal.pone.0078758",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001748",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001748",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Henry & Obleser (2012) — Dissociable Neural Response Signatures for Slow AM and FM in Human Auditory Cortex",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "5.81 GB (33 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Raw EEG recordings from 16 participants passively listening to amplitude-modulated (AM) and frequency-modulated (FM) narrow-band noise with a 3 Hz modulation rate. The data were originally collected by Henry and Obleser to study dissociable neural response signatures for slow AM and FM in human auditory cortex. This BIDS version contains 32 recordings (16 participants x 2 conditions), converted to BrainVision format from TMSi Refa files.",
-  "methods_description": "EEG was recorded with a TMSi Refa amplifier at 500 Hz using 64 ExG EEG channels, a nose channel, and 2 bipolar EOG channels, plus a trigger channel. Participants listened passively to AM and FM narrow-band noise. The recordings were converted to BrainVision float32 format, with triggers saved as events.tsv.",
   "keywords": [
     {
       "term": "EEG"
@@ -66,5 +34,37 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     }
   ],
-  "source_hash": "2df182a4db569b2c9858eb4aa7fe49d10c4e35645356a7749574ad319b654833"
+  "related_identifiers": [
+    {
+      "identifier": "10.1371/journal.pone.0078758",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001748",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001748",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "5.81 GB (33 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "source_hash": "a5b0014235c261e7997e0e9ce5bb1fac47eb9446cd20b8fee6c55909fd070d06"
 }
