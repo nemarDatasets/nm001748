@@ -1,0 +1,25 @@
+{
+  "Name": "Henry & Obleser (2012) — Dissociable Neural Response Signatures for Slow AM and FM in Human Auditory Cortex",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Molly J Henry",
+    "Jonas Obleser"
+  ],
+  "HowToAcknowledge": "Cite Henry & Obleser 2013, PLOS ONE 8:e78758, doi:10.1371/journal.pone.0078758 and source https://huggingface.co/datasets/fabricioslv/omnimind-neuro-henry-obleser-meg-amfm.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0078758",
+    "https://huggingface.co/datasets/fabricioslv/omnimind-neuro-henry-obleser-meg-amfm/tree/e3c537a55a80a9fc10edf3e60fdc80a0ebd8ee47"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://huggingface.co/datasets/fabricioslv/omnimind-neuro-henry-obleser-meg-amfm/tree/e3c537a55a80a9fc10edf3e60fdc80a0ebd8ee47",
+      "Version": "e3c537a55a80a9fc10edf3e60fdc80a0ebd8ee47"
+    }
+  ],
+  "EthicsApprovals": [
+    "The procedure was approved of by the ethics committee of the medical faculty of the University of Leipzig and in accordance with the declaration of Helsinki. Written informed consent was obtained from all participants prior to the experiment."
+  ],
+  "Version": "1.0.0"
+}

@@ -1,0 +1,16 @@
+{
+  "TaskName": "FM listening",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "EEGReference": "A1",
+  "RecordingType": "continuous",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 2,
+  "Manufacturer": "TMSi",
+  "ManufacturersModelName": "Refa8-64e4b4a",
+  "EEGPlacementScheme": "10-20 extended",
+  "TaskDescription": "Passive listening to FM-modulated narrow-band noise at 3 Hz, Henry & Obleser 2013.",
+  "Instructions": "Listen attentively",
+  "InstitutionName": "Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig"
+}

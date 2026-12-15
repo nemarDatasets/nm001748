@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant label, numeric base from original file IDs. 100 merges 101 AM and 100 FM as same person, 16 participants total."
+  }
+}

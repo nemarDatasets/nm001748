@@ -1,0 +1,8 @@
+{
+  "value": {
+    "Description": "Trigger value from TMSi TRIGGER channel, 55=start, 201-208 stimulus codes"
+  },
+  "trial_type": {
+    "Description": "Trigger code label"
+  }
+}
