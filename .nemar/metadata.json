@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Henry & Obleser (2012) — Dissociable Neural Response Signatures for Slow AM and FM in Human Auditory Cortex",
-  "description": "Raw EEG recordings from 16 participants passively listening to amplitude-modulated (AM) and frequency-modulated (FM) narrow-band noise with 3 Hz modulation. The data were originally collected by Henry & Obleser at MPI Leipzig to study dissociable neural response signatures for slow AM and FM in human auditory cortex. This BIDS version was converted from a re-hosted HuggingFace copy and contains 32 recordings (2 conditions per participant).",
-  "methods_description": "EEG was recorded with a TMSi Refa amplifier at 500 Hz with 64 EEG channels plus a nasal reference and 2 bipolar EOG channels. Participants passively listened to AM and FM narrow-band noise stimuli. The original TMSi int32 recordings were converted to BrainVision float32 µV format, and trigger channel data were saved as events.tsv.",
+  "description": "Raw EEG recordings from 16 participants passively listening to amplitude-modulated (AM) and frequency-modulated (FM) narrow-band noise with a 3 Hz modulation rate. The data were originally collected at the MPI Leipzig to study dissociable neural response signatures for slow AM and FM in human auditory cortex. This BIDS version contains 32 recordings (16 participants x 2 conditions) converted to BrainVision format from a re-hosted HuggingFace copy.",
+  "methods_description": "EEG was recorded with a TMSi Refa amplifier at 500 Hz using 64 ExG EEG channels, a nose reference channel and 2 bipolar EOG channels. Recordings were converted from the raw TMSi format to BrainVision float32 (µV), and trigger channels were exported as events.tsv. Participants passively listened to AM or FM narrow-band noise (3 Hz modulation).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,9 +15,7 @@
       "term": "EEG"
     },
     {
-      "term": "Auditory Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
+      "term": "auditory cortex"
     },
     {
       "term": "amplitude modulation"
@@ -61,10 +59,12 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "a5b0014235c261e7997e0e9ce5bb1fac47eb9446cd20b8fee6c55909fd070d06"
+  "source_hash": "a1dc87953067929fce283b25c7108c98c44cf53c28e1e1c12afb90dc23bd3fbe"
 }
