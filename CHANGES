@@ -1,5 +1,12 @@
-1.0.1 2026-12-17
-  - Generated derivatives/neuralreport/ via neural_report_qc.
+1.0.2	2026-12-20
+	- Name changed to the original Dryad deposit title (doi:10.5061/dryad.5922k); the "(2012)" label is removed.
+	- Citation reconciled to Henry & Obleser (2013), PLOS ONE 8(10):e78758, doi:10.1371/journal.pone.0078758. The HuggingFace mirror card's DOI 10.1371/journal.pone.0035049 was a typo and is not used.
+	- SourceDatasets now points to the original raw deposit Dryad doi:10.5061/dryad.5922k (CC0-1.0); the HuggingFace mirror is kept in ReferencesAndLinks as a secondary re-host.
+	- README rewritten: exact counts (16 participants, 32 recordings, 66 channels, 500 Hz, 13.135163 h), added directory layout, removed unverified validation claim.
+	- derivatives/neuralreport README and summary title updated to the new Name.
 
-1.0.0 2026-12-15
-  - Initial BIDS release: 16 participants, 32 TMSi Refa recordings (AM/FM) converted to BrainVision, header-measured 13.135h from Henry & Obleser 2013.
+1.0.1	2026-12-17
+	- Generated derivatives/neuralreport/ via neural_report_qc.
+
+1.0.0	2026-12-15
+	- Initial BIDS release: 16 participants, 32 TMSi Refa recordings (AM/FM) converted to BrainVision, header-measured 13.135h from Henry & Obleser 2013.

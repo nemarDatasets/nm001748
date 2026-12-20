@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-17T01:30:07+00:00",
   "dataset_id": "nm001748",
-  "dataset_title": "Henry & Obleser (2012) \u2014 Dissociable Neural Response Signatures for Slow AM and FM in Human Auditory Cortex",
+  "dataset_title": "Data from: Dissociable neural response signatures for slow amplitude and frequency modulation in human auditory cortex",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

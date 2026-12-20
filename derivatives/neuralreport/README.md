@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Henry & Obleser (2012) — Dissociable Neural Response Signatures for Slow AM and FM in Human Auditory Cortex`.
+Automated signal quality and feasibility summary for `Data from: Dissociable neural response signatures for slow amplitude and frequency modulation in human auditory cortex`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
