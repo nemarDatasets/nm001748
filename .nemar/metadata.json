@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Dissociable neural response signatures for slow amplitude and frequency modulation in human auditory cortex",
-  "description": "Raw EEG recordings from 16 participants passively listening to amplitude-modulated (AM) and frequency-modulated (FM) narrow-band noise with a 3 Hz modulation rate. The study investigates dissociable neural response signatures for slow amplitude and frequency modulation in human auditory cortex. This BIDS release converts the original TMSi Refa recordings to BrainVision format, with 64 EEG channels plus 2 EOG channels sampled at 500 Hz and trigger events saved as events files.",
-  "methods_description": "Passive listening to AM and FM narrow-band noise (3 Hz modulation), recorded with a TMSi Refa amplifier at 500 Hz (64 ExG EEG channels, nose reference channel, 2 bipolar EOG channels and a trigger channel). Recordings were converted from int32 interleaved raw files to BrainVision float32 microvolt format without signal preprocessing. Triggers were exported as events.tsv.",
+  "description": "A raw EEG dataset of 16 participants passively listening to amplitude-modulated (AM) and frequency-modulated (FM) narrow-band noise with a 3 Hz modulation rate. It was collected to examine dissociable neural response signatures for slow amplitude and frequency modulation in human auditory cortex. The BIDS release contains 32 BrainVision recordings (one per participant and condition) with 64 EEG channels and 2 EOG channels sampled at 500 Hz, plus trigger events.",
+  "methods_description": "Recordings were made with a TMSi Refa amplifier at 500 Hz (64 EEG channels including a nose reference channel, 2 bipolar EOG channels, and a trigger channel). Participants passively listened to AM and FM narrow-band noise with 3 Hz modulation. Data were converted from the original int32 TMSi format to BrainVision float32 in microvolts, with triggers saved as events.tsv. No signal preprocessing was applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,9 +27,9 @@
       "term": "passive listening"
     },
     {
-      "term": "Auditory Perception",
+      "term": "Auditory Cortex",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     }
   ],
   "related_identifiers": [
@@ -72,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1b2684d6f49b4ca3cf80eefa409c21edb8e673a99e30e9315b8e7879004b6205"
+  "source_hash": "4c50ecf1ec6bf5acef3ac424d95daaa856cf9df87962b666bc0b62c0d5379265"
 }
